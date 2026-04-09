@@ -1,0 +1,36 @@
+# JewelBot — Python dependencies
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# HTTP
+httpx==0.27.2
+
+# Redis (async)
+redis==5.0.8
+
+# AI APIs
+anthropic==0.34.2
+replicate==0.32.1
+stability-sdk==0.8.5  # or use httpx directly (recommended)
+
+# Storage (Cloudflare R2 via boto3)
+boto3==1.35.0
+
+# Supabase (optional — for user management)
+supabase==2.7.4
+
+# Background tasks (Celery for production scale-out)
+celery==5.4.0
+celery[redis]==5.4.0
+
+# Utils
+python-dotenv==1.0.1
+Pillow==10.4.0
+
+# Dev / test
+pytest==8.3.3
+pytest-asyncio==0.23.8
+httpx==0.27.2
